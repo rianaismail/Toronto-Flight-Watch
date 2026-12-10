@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T22:44:22.140Z",
+  "generatedAt": "2026-12-10T01:54:28.530Z",
   "source": "flightapi.io (rotating, 1 route/day - see script header)",
   "todaysCheck": {
-    "route": "sjc",
+    "route": "fll",
     "combo": [
-      "2026-11-07",
-      "2026-11-08"
+      "2027-01-24",
+      "2027-01-31"
     ]
   },
   "nextTrip": {
@@ -67,8 +67,8 @@
         "ok": false,
         "reason": "403 {\"message\":\"Your request quota has reached its maximum limits. Kindly upgrade your plan to continue using it.\",\"help\":\"If you need more FREE credits before upgrading then email us at info@flightapi.io\",\"upgradeLink\":\"https://api.flightapi.io/pricing\"}",
         "lastAttempt": [
-          "2027-01-16",
-          "2027-01-23"
+          "2027-01-24",
+          "2027-01-31"
         ]
       },
       "points": {
@@ -79,7 +79,7 @@
         "partnerChartBookable": false,
         "note": "No Star Alliance partner flies this route - real redemption is Air Canada's own dynamic pricing, not this fixed-chart figure. See methodology.md."
       },
-      "checkedAt": "2026-12-02T09:41:03.625Z"
+      "checkedAt": "2026-12-10T01:54:28.530Z"
     },
     "japan": {
       "label": "Japan (NRT)",
