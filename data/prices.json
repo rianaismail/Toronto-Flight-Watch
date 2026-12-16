@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T09:04:09.157Z",
+  "generatedAt": "2026-12-16T05:21:15.612Z",
   "source": "flightapi.io (rotating, 1 route/day - see script header)",
   "todaysCheck": {
-    "route": "sfo",
+    "route": "sjc",
     "combo": [
-      "2026-11-04",
-      "2026-11-11"
+      "2026-11-07",
+      "2026-11-08"
     ]
   },
   "nextTrip": {
@@ -59,7 +59,7 @@
         "partnerChartBookable": false,
         "note": "No Star Alliance partner flies this route - real redemption is Air Canada's own dynamic pricing, not this fixed-chart figure. See methodology.md."
       },
-      "checkedAt": "2026-12-08T22:44:22.140Z"
+      "checkedAt": "2026-12-16T05:21:15.611Z"
     },
     "fll": {
       "label": "Fort Lauderdale",
