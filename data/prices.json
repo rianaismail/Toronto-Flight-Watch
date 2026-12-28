@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T17:36:14.022Z",
+  "generatedAt": "2026-12-28T21:46:54.523Z",
   "source": "flightapi.io (rotating, 1 route/day - see script header)",
   "todaysCheck": {
-    "route": "japan",
+    "route": "seoul",
     "combo": [
-      "2027-02-25",
-      "2027-03-07"
+      "2027-02-26",
+      "2027-03-08"
     ]
   },
   "nextTrip": {
@@ -107,8 +107,8 @@
         "ok": false,
         "reason": "403 {\"message\":\"Your request quota has reached its maximum limits. Kindly upgrade your plan to continue using it.\",\"help\":\"If you need more FREE credits before upgrading then email us at info@flightapi.io\",\"upgradeLink\":\"https://api.flightapi.io/pricing\"}",
         "lastAttempt": [
-          "2027-02-18",
-          "2027-02-28"
+          "2027-02-26",
+          "2027-03-08"
         ]
       },
       "points": {
@@ -119,7 +119,7 @@
         "partnerChartBookable": true,
         "note": "Chart-bookable via a genuine Star Alliance partner award."
       },
-      "checkedAt": "2026-12-20T16:28:33.927Z"
+      "checkedAt": "2026-12-28T21:46:54.523Z"
     }
   }
 }
